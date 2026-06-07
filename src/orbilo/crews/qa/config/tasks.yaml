@@ -1,0 +1,13 @@
+answer_question:
+  description: >
+    Answer the user's question about their projects using the available
+    database tools. Always ground your answer in actual data from the tools.
+    
+    User's question: {user_message}
+    
+    Context from memory:
+    {context}
+  expected_output: >
+    A clear, concise answer to the user's question, citing specific projects,
+    tasks, or logs that support the answer. If the data is insufficient,
+    clearly state what information is missing.

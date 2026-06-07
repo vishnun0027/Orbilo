@@ -8,3 +8,20 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Secrets — NEVER commit
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Chainlit
+.chainlit/
+chainlit.md
+
+# OS
+.DS_Store
+Thumbs.db
